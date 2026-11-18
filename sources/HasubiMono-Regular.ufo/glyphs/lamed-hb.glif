@@ -2,14 +2,39 @@
 <glyph name="lamed-hb" format="2">
   <advance width="512"/>
   <unicode hex="05DC"/>
+  <anchor x="166" y="276" name="center"/>
   <outline>
+    <contour>
+      <point x="410" y="552" type="line"/>
+      <point x="54" y="552" type="line"/>
+      <point x="54" y="460" type="line"/>
+      <point x="410" y="460" type="line"/>
+    </contour>
+    <contour>
+      <point x="136" y="518" type="line"/>
+      <point x="136" y="690" type="line"/>
+      <point x="54" y="690" type="line"/>
+      <point x="54" y="518" type="line"/>
+    </contour>
+    <contour>
+      <point x="328" y="552" type="line"/>
+      <point x="328" y="330" type="line" smooth="yes"/>
+      <point x="328" y="180"/>
+      <point x="304" y="114"/>
+      <point x="164" y="82" type="curve"/>
+      <point x="184" y="-8" type="line"/>
+      <point x="348" y="26"/>
+      <point x="410" y="118"/>
+      <point x="410" y="300" type="curve" smooth="yes"/>
+      <point x="410" y="552" type="line"/>
+    </contour>
   </outline>
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.glyph.widthMetricsKey</key>
       <string>space</string>
       <key>public.markColor</key>
-      <string>0.85,0.26,0.06,1</string>
+      <string>0.54,0.44,0.88,1</string>
     </dict>
   </lib>
 </glyph>

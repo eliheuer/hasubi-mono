@@ -2,14 +2,34 @@
 <glyph name="zayin-hb" format="2">
   <advance width="512"/>
   <unicode hex="05D6"/>
+  <anchor x="120" y="276" name="center"/>
   <outline>
+    <contour>
+      <point x="384" y="552" type="line"/>
+      <point x="76" y="552" type="line"/>
+      <point x="76" y="460" type="line"/>
+      <point x="384" y="460" type="line"/>
+    </contour>
+    <contour>
+      <point x="260" y="456" type="line"/>
+      <point x="234" y="442"/>
+      <point x="204" y="398"/>
+      <point x="204" y="330" type="curve" smooth="yes"/>
+      <point x="204" y="0" type="line"/>
+      <point x="286" y="0" type="line"/>
+      <point x="286" y="320" type="line" smooth="yes"/>
+      <point x="286" y="392"/>
+      <point x="296" y="460"/>
+      <point x="356" y="460" type="curve"/>
+      <point x="260" y="490" type="line"/>
+    </contour>
   </outline>
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.glyph.widthMetricsKey</key>
       <string>space</string>
       <key>public.markColor</key>
-      <string>0.85,0.26,0.06,1</string>
+      <string>0.54,0.44,0.88,1</string>
     </dict>
   </lib>
 </glyph>

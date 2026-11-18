@@ -2,14 +2,41 @@
 <glyph name="peFinal-hb" format="2">
   <advance width="512"/>
   <unicode hex="05E3"/>
+  <anchor x="234" y="362" name="center"/>
   <outline>
+    <contour>
+      <point x="322" y="-212" type="line"/>
+      <point x="432" y="-212" type="line"/>
+      <point x="432" y="372" type="line" smooth="yes"/>
+      <point x="432" y="490"/>
+      <point x="372" y="552"/>
+      <point x="248" y="552" type="curve" smooth="yes"/>
+      <point x="82" y="552" type="line"/>
+      <point x="66" y="490"/>
+      <point x="46" y="314"/>
+      <point x="42" y="202" type="curve"/>
+      <point x="152" y="200" type="line"/>
+      <point x="156" y="278"/>
+      <point x="160" y="356"/>
+      <point x="168" y="428" type="curve"/>
+      <point x="220" y="428" type="line" smooth="yes"/>
+      <point x="298" y="428"/>
+      <point x="322" y="402"/>
+      <point x="322" y="294" type="curve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="226" y="174" type="line"/>
+      <point x="242" y="296" type="line"/>
+      <point x="66" y="322" type="line"/>
+      <point x="42" y="202" type="line"/>
+    </contour>
   </outline>
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.glyph.widthMetricsKey</key>
       <string>space</string>
       <key>public.markColor</key>
-      <string>0.85,0.26,0.06,1</string>
+      <string>0.54,0.44,0.88,1</string>
     </dict>
   </lib>
 </glyph>
