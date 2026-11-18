@@ -74,8 +74,13 @@ diff: ## Build main, or BASE=..., and the working tree, and compare them with di
 	$(PYTHON) sources/compare_builds.py "$(BASE)"
 
 RUNEBENDER ?= runebender
-runebender: ## Open the Hasubi designspace in native Runebender
-	"$(RUNEBENDER)" sources/Hasubi-Mono.designspace &
+runebender: sources/Hasubi-Mono-Editor.designspace ## Open both working UFOs in native Runebender
+	"$(RUNEBENDER)" $< &
+
+# The native reader rejects the legacy source copy flags from the Glyphs export.
+sources/Hasubi-Mono-Editor.designspace: sources/Hasubi-Mono.designspace
+	sed -E '/^[[:space:]]*<(lib|groups|features|info) copy="1"\/>[[:space:]]*$$/d' $< > $@.tmp
+	mv $@.tmp $@
 
 ##@ Proofs, specimen and media
 

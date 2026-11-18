@@ -2,7 +2,6 @@
 <glyph name="sheqel" format="2">
   <advance width="512"/>
   <unicode hex="20AA"/>
-  <image fileName="Images/sheqel-Regular.tif" xOffset="848" yOffset="139"/>
   <outline>
     <contour>
       <point x="353" y="608" type="line" smooth="yes"/>
@@ -63,6 +62,15 @@
   </outline>
   <lib>
     <dict>
+      <key>org.fontgarden.legacyBackgroundImage</key>
+      <dict>
+        <key>fileName</key>
+        <string>Images/sheqel-Regular.tif</string>
+        <key>xOffset</key>
+        <integer>848</integer>
+        <key>yOffset</key>
+        <integer>139</integer>
+      </dict>
       <key>com.schriftgestaltung.backgroundImage.alpha</key>
       <integer>50</integer>
       <key>com.schriftgestaltung.backgroundImage.crop</key>

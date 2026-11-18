@@ -25,3 +25,5 @@ Thumbs.db
 /.omp/
 /.claude/
 __pycache__/
+/sources/Hasubi-Mono-Editor.designspace
+/sources/Hasubi-Mono-Editor.designspace.tmp

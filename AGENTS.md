@@ -18,4 +18,4 @@ Run the scoped change check, build, QA and proof on the finished batch. Inspect 
 
 ## Opening the editor
 
-Use the native Font.Garden Runebender workflow from Virtua Grotesk. Run `make runebender` to open `sources/Hasubi-Mono.designspace`. To select a newer local build, pass its executable as `RUNEBENDER=/absolute/path/to/runebender`. Leave other project windows open. List live editor sessions and verify the Hasubi designspace, source and document epoch before applying an editor change.
+Use the native Font.Garden Runebender workflow from Virtua Grotesk. Run `make runebender` to open a generated editor designspace beside the build designspace. Both point to the same working UFOs. The editor copy omits the four legacy source copy flags that the native reader rejects. Make axis and instance edits in `sources/Hasubi-Mono.designspace`. To select a newer local build, pass its executable as `RUNEBENDER=/absolute/path/to/runebender`. Leave other project windows open. List live editor sessions and verify the Hasubi designspace, source and document epoch before applying an editor change.
