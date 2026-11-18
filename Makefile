@@ -73,9 +73,9 @@ render: ## Draw glyphs large for review into output/render/: make render GLYPHS=
 diff: ## Build main, or BASE=..., and the working tree, and compare them with diffenator3 into output/diff/
 	$(PYTHON) sources/compare_builds.py "$(BASE)"
 
-PORT ?= 8765
-runebender: ## Open Hasubi in the web editor (PORT=... selects another port)
-	runebender-serve sources/Hasubi-Mono.designspace --port $(PORT) --open
+RUNEBENDER ?= runebender
+runebender: ## Open the Hasubi designspace in native Runebender
+	"$(RUNEBENDER)" sources/Hasubi-Mono.designspace &
 
 ##@ Proofs, specimen and media
 

@@ -18,10 +18,4 @@ Run the scoped change check, build, QA and proof on the finished batch. Inspect 
 
 ## Opening the editor
 
-Use the web workspace server with the working designspace. Choose a free port if the default port already serves a project, verify the workspace and entry source, and leave the server running for the session.
-
-```sh
-runebender-serve sources/Hasubi-Mono.designspace --open
-```
-
-For a different port, add `--port N`. Browser saves write to the served worktree. Use a separate worktree and port for a second assignment. The Runebender MCP configuration targets the native live-editor bridge. Use that bridge only for an explicitly requested native session after verifying the connected document, master and source ID. Use the web workspace for ordinary editor checks.
+Use the native Font.Garden Runebender workflow from Virtua Grotesk. Run `make runebender` to open `sources/Hasubi-Mono.designspace`. To select a newer local build, pass its executable as `RUNEBENDER=/absolute/path/to/runebender`. Leave other project windows open. List live editor sessions and verify the Hasubi designspace, source and document epoch before applying an editor change.
