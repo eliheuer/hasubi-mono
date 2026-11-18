@@ -1,6 +1,6 @@
 # Hasubi Mono
 
-Hasubi Mono (حاسوبي مونو) is Eli Heuer’s condensed, horizontal-contrast monospace for terminals and text editors. The Arabic gives the family its stroke contrast. Latin follows it across the same narrow columns. Hebrew is part of the design brief. The 27 encoded Hebrew letters currently have empty outlines.
+Hasubi Mono (حاسوبي مونو) is Eli Heuer’s condensed, horizontal-contrast monospace for terminals and text editors. The Arabic gives the family its stroke contrast. Latin follows it across the same narrow columns. The 27 Hebrew base and final letters have purple review drawings in both masters.
 
 ## Reading the drawings
 
@@ -58,14 +58,10 @@ policy = "Revise the named construction."
 
 The full Fontspector report retains inherited findings from the Glyphs build, including off-grid coordinates, intentional join gaps, missing ink, mark placement and exceptional widths. The Hasubi baseline gate checks new failures in each font and check. A passing migration gate does not establish release readiness.
 
-## Hebrew pilot
+## Hebrew drawings
 
-Hebrew is required for the first release. The current 27 encoded base and final letters are empty. Hebrew roof height, stroke proportions and terminal treatment still need a designer-reviewed precedent. The Latin cap and lowercase heights provide two comparison lines, and alef-ar provides a measured upright in the same cell.
+All 22 letters and five finals (U+05D0–U+05EA) start from Liron Lavi Turkenich’s upright Hebrew drawings for Cascadia Code. Regular uses Cascadia Regular and Black uses Cascadia Bold. The fit scales horizontal coordinates by 512/1200 and vertical coordinates by 552/1200 about the baseline origin. This preserves the 512-unit Hasubi advance and fits the donor’s Regular alef height to 552, close to the Latin x-height of 544. The anchors follow the same transform. Round fitted outline and anchor coordinates to the nearest two font units. Both masters are purple pending designer review. [Donor source and credits](https://github.com/microsoft/cascadia-code/tree/56bcca3f2c1e4cb19458954f0e2bb4635960df91)
 
-Start in Regular with א ב ו מ ש. Vav tests a single upright and its head in a wide field of white. Bet tests a roof, a side and the projecting foot. Alef tests how its diagonal and two arms stay distinct. Mem and shin test whether several strokes leave enough internal white in one cell. Set אבא, שוב and מבוא at terminal size, beside `non`, figures and Arabic. Compare the roof line, baseline, apparent darkness and openings. Record the designer’s chosen dimensions and the approved example glyphs here after review.
+Compare א ב ו מ ש at terminal size. Check that alef’s arms read distinctly around the diagonal, bet’s foot projects past its roof, vav’s head remains clear in the open cell, and mem and shin keep their internal openings at heavier weights. Set אבא, שוב and מבוא beside `non` and حاسوبي مونو. Compare roof height, baseline, apparent darkness and white space in the Regular, 650 and Black instances. Use מלך, שלום, ענן, עוף and עץ to check all five finals in context. Decide whether the Bold donor has enough weight for Hasubi Black alongside Latin and Arabic before treating these proportions as approved references.
 
-Use the approved Regular pilot to construct Black, and compare both with 650 before extending the alphabet. Review the five finals at word endings and test שלום alongside code and punctuation. Follow [the drafting workflow](AGENTS.md) for scoped assignments, donor protection, purple drafts and independent visual review.
-
-The current Hebrew starting study adapts the editable Cascadia Code Hebrew by Liron Lavi Turkenich. The study uses both upright Regular and Bold donor UFOs. All 27 letters retain the donor contours, bearings and anchor relationships under a common transform per axis. The trial fit maps the 1200-unit cell to 512 and the Regular alef height to 552. Compare the curved shoulder of mem, the inside branches of shin and the projecting foot of bet at terminal size. Hasubi Black still needs a weight decision after the designer reviews Regular.
-
-Rebuild the study with `.venv/bin/python sources/draft_hebrew.py PATH_TO_CASCADIA_CHECKOUT`. The script verifies the pinned revision and writes editable study UFOs, a proof, upstream license and attribution under `output/hebrew-pilot/ofl-study/`. Carry the upstream copyright and OFL notice forward when integrating any derived outlines. [Donor source and credits](https://github.com/microsoft/cascadia-code/tree/56bcca3f2c1e4cb19458954f0e2bb4635960df91)
+Reproduce the donor fit with `.venv/bin/python sources/draft_hebrew.py PATH_TO_CASCADIA_CHECKOUT`. The script verifies the pinned revision and writes the study, attribution and license under `output/hebrew-pilot/ofl-study/`. The working designspace uses the two Hasubi UFOs in `sources/`. [Hasubi license and donor notice](OFL.txt)

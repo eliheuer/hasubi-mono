@@ -2,7 +2,7 @@
 
 Hasubi Mono (حاسوبي مونو) is a condensed horizontal-contrast monospace designed by Eli Heuer for editing Arabic and Persian text and code in terminals. Hasubi is a transliteration of حاسوبي, “my computer.”
 
-**In development.** The current weight axis runs from Regular to Black (400–900). Latin and Arabic drawings are in progress. Hebrew is planned for the first release. The current sources contain placeholders for its 27 letters.
+**In development.** The current weight axis runs from Regular to Black (400–900). Latin and Arabic drawings are in progress. All 27 Hebrew letters have purple review drawings in both masters. They adapt Liron Lavi Turkenich’s Hebrew for Cascadia Code. [Donor credits](https://github.com/microsoft/cascadia-code/blob/56bcca3f2c1e4cb19458954f0e2bb4635960df91/README.md#L78)
 
 [Print proof](https://eliheuer.github.io/hasubi-mono/proof.pdf) · [Google Fonts preparation](documentation/google-fonts.md)
 
