@@ -73,6 +73,9 @@ render: ## Draw glyphs large for review into output/render/: make render GLYPHS=
 diff: ## Build main, or BASE=..., and the working tree, and compare them with diffenator3 into output/diff/
 	$(PYTHON) sources/compare_builds.py "$(BASE)"
 
+reference-fonts: ## Fetch the comparison families listed in CONTEXT.md
+	$(FGTOOLS) fetch-reference-fonts --project
+
 RUNEBENDER ?= runebender
 runebender: sources/Hasubi-Mono-Editor.designspace ## Open both working UFOs in native Runebender
 	"$(RUNEBENDER)" $< &
@@ -89,6 +92,9 @@ formats: ## List the names that FORMAT, CANVAS and PAGE take
 
 proof: $(BUILD) ## Build, then write the print proof to output/proof/proof.pdf, or its pages PAGE=...
 	$(PYTHON) sources/print_proof.py $(PAGE)
+
+proofs: $(BUILD) ## Render compact print and full review PDFs with plain and red-grid versions
+	$(PYTHON) sources/print_proof.py --suite $(PAGE)
 
 specimen: $(BUILD) ## Build, then write the print specimen to output/specimen/, or its pages PAGE=...
 	$(FGTOOLS) media --specimen $(PAGE)
@@ -116,4 +122,4 @@ proof-web: $(BUILD) ## Build, then serve the font beside the fonts of reference-
 clean: ## Remove fonts/ and output/
 	rm -rf fonts output
 
-.PHONY: test-catalog-profile package-google-fonts test-package-google-fonts check-readiness help setup venv build test test-google-fonts test-fontgarden status queue check-design check-changes render diff runebender formats proof specimen media copy-format site proof-web collect-site clean
+.PHONY: test-catalog-profile package-google-fonts test-package-google-fonts check-readiness help setup venv build test test-google-fonts test-fontgarden status queue check-design check-changes render diff reference-fonts runebender formats proof proofs specimen media copy-format site proof-web collect-site clean

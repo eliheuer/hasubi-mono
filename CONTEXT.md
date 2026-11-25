@@ -65,3 +65,12 @@ All 22 letters and five finals (U+05D0–U+05EA) start from Liron Lavi Turkenich
 Compare א ב ו מ ש at terminal size. Check that alef’s arms read distinctly around the diagonal, bet’s foot projects past its roof, vav’s head remains clear in the open cell, and mem and shin keep their internal openings at heavier weights. Set אבא, שוב and מבוא beside `non` and حاسوبي مونو. Compare roof height, baseline, apparent darkness and white space in the Regular, 650 and Black instances. Use מלך, שלום, ענן, עוף and עץ to check all five finals in context. Decide whether the Bold donor has enough weight for Hasubi Black alongside Latin and Arabic before treating these proportions as approved references.
 
 Reproduce the donor fit with `.venv/bin/python sources/draft_hebrew.py PATH_TO_CASCADIA_CHECKOUT`. The script verifies the pinned revision and writes the study, attribution and license under `output/hebrew-pilot/ofl-study/`. The working designspace uses the two Hasubi UFOs in `sources/`. [Hasubi license and donor notice](OFL.txt)
+
+## Reference fonts for comparison
+
+Run `make reference-fonts` to install the upright comparison font for the browser proof. The Hebrew drafting notes above identify the exact upstream source revision used for the drawings.
+
+```toml
+[reference_fonts.families]
+cascadiacode = "Compare the Hebrew draft with the donor family's upright Regular and Bold."
+```

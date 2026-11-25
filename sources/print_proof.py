@@ -1,6 +1,6 @@
 """Render the fgtools proof with Hasubi's Arabic mark and joining tables."""
 import runpy
-import sys
+from argparse import ArgumentParser
 import unicodedata
 from itertools import chain
 from pathlib import Path
@@ -74,7 +74,54 @@ def draw(sheet, job):
     return skipped
 
 
+def add_review_grid(sheet):
+    (x, y), (cols, rows), step = (sheet.grid[key] for key in ("origin", "live", "module"))
+    right, bottom = x + cols * step, y + rows * step
+    red = (220, 45, 45)
+    lines = [("line", x + col * step, y, x + col * step, bottom, 1, red)
+             for col in range(cols + 1)]
+    lines.extend(("line", x, y + row * step, right, y + row * step, 1, red)
+                 for row in range(rows + 1))
+    for page in sheet.pages:
+        page["items"].extend(lines)
+
+
+def review_book(layout, brand, job, pages, overrides, edition):
+    colors = media.brand_colors(brand)
+    canvas = media.canvases()["page"]
+    units = media.project_layout(layout)
+    sheets = []
+    for page in pages:
+        name = overrides.get(page, page)
+        script = media.DEFAULTS / "proofs" / f"{name}.py"
+        table = {"script": script} if script.is_file() else brand["format"][name]
+        sheet, reason = media.compose(table, job, canvas, units, colors, name)
+        if sheet is None:
+            print(f"{page}: {reason}")
+            continue
+        if sheet.faults:
+            raise SystemExit("\n".join(sheet.faults))
+        sheets.append(sheet)
+    if not sheets:
+        raise SystemExit("No requested pages could be rendered.")
+    directory = layout.root / "output" / "proof"
+    directory.mkdir(parents=True, exist_ok=True)
+    for suffix in ("", "-grid"):
+        if suffix:
+            for sheet in sheets:
+                add_review_grid(sheet)
+        output = directory / f"{edition}-proof{suffix}.pdf"
+        result = media.run_plotter(layout, sheets, output)
+        if result.returncode or not output.is_file():
+            raise SystemExit(f"DesignBot failed for {output.name}: {result.stdout}{result.stderr}")
+        print(f"{output.relative_to(layout.root)}  {sum(len(sheet.pages) for sheet in sheets)} pages")
+
+
 def main():
+    parser = ArgumentParser(description=__doc__)
+    parser.add_argument("--suite", action="store_true")
+    parser.add_argument("pages", nargs="*")
+    args = parser.parse_args()
     layout = project.load()
     brand = media.load_brand(layout)
     font, facts = media.font_type(layout)
@@ -83,7 +130,15 @@ def main():
     overrides = {"arabic-marks": "hasubi-marks", "arabic-joining": "hasubi-joining"}
     for name in overrides.values():
         brand["format"][name] = {"script": Path(__file__)}
-    pages = [overrides.get(page, page) for page in media.pages(media.PROOF, sys.argv[1:])]
+    selected = media.pages(media.PROOF, args.pages)
+    if args.suite:
+        # The compact edition samples text, spacing and weight. The full edition
+        # also includes character inventory, interpolation and the Arabic tables.
+        compact = ["release", "sizes", "reading", "spacing", "weights"]
+        for edition, pages in (("print", selected if args.pages else compact), ("full", selected)):
+            review_book(layout, brand, job, pages, overrides, edition)
+        return
+    pages = [overrides.get(page, page) for page in selected]
     media.book(layout, brand, job, media.project_layout(layout), media.brand_colors(brand),
                pages, "proof", "output/proof/proof.pdf")
 

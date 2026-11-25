@@ -9,3 +9,9 @@
 # fgtools is the shared tooling of Font.Garden projects, pinned to a commit.
 # It brings gftools, fontc and Fontspector support with it.
 fgtools @ git+https://github.com/fontgarden/fgtools@58a5375ac5d679c1cca40175daf7bf810417bf02
+# Direct imports in the Hasubi build, readiness, packaging and drafting scripts.
+fonttools
+gfmetadata
+gftools
+glyphsets
+ufoLib2
