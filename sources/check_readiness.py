@@ -18,6 +18,7 @@ from fgtools import glif_lint, project, qa, shaped_font, source_inventory
 from fontTools.ttLib import TTFont
 
 from check_donors import affected, structure, users_of
+from check_mark_attachment import verify_findings
 
 
 def source_report(source, output):
@@ -97,7 +98,7 @@ def location_report(instance, samples, cell, latin_core):
             'hebrew_letters_drawn': 27 - len(missing_hebrew), 'hebrew_missing_blank_or_aliased': missing_hebrew}
 
 
-def run_profile(source, output, fonts):
+def run_profile(source, output, fonts, weights):
     checks = ('interpolation_issues', 'contour_count', 'outline_direction',
               'overlapping_path_segments', 'opentype/monospace', 'family/win_ascent_and_descent',
               'googlefonts/glyphsets/shape_languages', 'fontgarden/arabic_joins',
@@ -124,8 +125,12 @@ def run_profile(source, output, fonts):
         for section in sections.values():
             for check in section:
                 if check['worst_status'] in {'WARN', 'FAIL', 'ERROR', 'FATAL'}:
-                    findings.append({'font': Path(path).name, 'check': check['check_id'],
-                                     'status': check['worst_status']})
+                    row = {'font': Path(path).name, 'check': check['check_id'], 'status': check['worst_status']}
+                    if row['check'] == 'fontgarden/marks_attach' and row['status'] == 'FAIL':
+                        evidence = verify_findings(Path(path), check, weights)
+                        if evidence:
+                            row['verified_zero_delta_attachments'] = evidence
+                    findings.append(row)
     return findings
 
 
@@ -137,7 +142,7 @@ def write_summary(output, report):
     core = first['gf_latin_core']
     blank = sorted({key for loc in locations for key in loc['gf_latin_core']['blank_visible']})
     widths = sorted({key for loc in locations for key in loc['width_exceptions']})
-    checks = {f['check'] for f in report['fontspector_findings']}
+    checks = {f['check'] for f in report['fontspector_findings'] if 'verified_zero_delta_attachments' not in f}
     lines = [
         '# Hasubi Mono design readiness', '',
         f"Variable font SHA-256 `{report['sha256']}`. Tested weights {', '.join(report['weights'])}.", '',
@@ -168,6 +173,11 @@ def write_summary(output, report):
     lines += ['', '## Shaping and terminal text', '']
     if not widths:
         lines.append('- Every encoded spacing character advances 512 units and every nonspacing mark advances zero at the sampled weights.')
+    verified = [r for r in report['fontspector_findings'] if 'verified_zero_delta_attachments' in r]
+    if verified:
+        lines.append(f"- For {len(verified)} fonts, the reported zero-displacement marks coincide with "
+                     "their Latin base anchors. HarfBuzz followed each anchor in an in-memory positioning "
+                     "test. The raw Fontspector findings and per-weight anchor evidence are retained below.")
     cases = {
         'googlefonts/glyphsets/shape_languages': 'Inspect the failing language rows and reproduce each string '
             'with HarfBuzz. Review modern Arabic joining and Latin combining-mark coverage.',
@@ -221,7 +231,7 @@ def main():
         for weight in weights:
             instance = shaped_font.Instance(path.name, font, data, weight)
             locations[f'{weight:g}'] = location_report(instance, samples, cell, latin_core)
-    findings = run_profile(source, output, [path, *sorted((source.fonts / 'ttf').glob('*.ttf'))])
+    findings = run_profile(source, output, [path, *sorted((source.fonts / 'ttf').glob('*.ttf'))], weights)
     report = {**masters, 'variable_font': path.name, 'sha256': hashlib.sha256(data).hexdigest(),
               'weights': locations, 'fontspector_findings': findings}
     write_summary(output, report)
@@ -240,7 +250,8 @@ def main():
                        or loc['visible_without_ink'] or loc['width_exceptions']
                        for loc in locations.values())
                 or any(row['status'] in {'ERROR', 'FATAL'}
-                       or row['status'] == 'FAIL' and row['check'] != 'fontgarden/arabic_joins'
+                       or (row['status'] == 'FAIL' and row['check'] != 'fontgarden/arabic_joins'
+                           and 'verified_zero_delta_attachments' not in row)
                        or row['check'] == 'interpolation_issues' for row in findings))
 
 
