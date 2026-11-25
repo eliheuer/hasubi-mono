@@ -2,6 +2,9 @@
 <glyph name="e" format="2">
   <advance width="512"/>
   <unicode hex="0065"/>
+  <anchor x="256" y="512" name="top"/>
+  <anchor x="256" y="0" name="bottom"/>
+  <anchor x="312" y="0" name="ogonek"/>
   <outline>
     <contour>
       <point x="256" y="-16" type="curve" smooth="yes"/>

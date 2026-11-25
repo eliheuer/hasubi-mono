@@ -32,6 +32,12 @@ feature fina;
 
 feature ccmp {
 # automatic
+# Match the comma forms used in the encoded Latvian letters.
+lookup ccmp_LatvianMarks {
+    sub [G K k L l N n R r] cedillacomb' by commaaccentcomb;
+    sub g cedillacomb' by commaturnedabovecomb;
+} ccmp_LatvianMarks;
+
 lookup ccmp_Other_1 {
 	@CombiningTopAccents = [acutecomb brevecomb caroncomb circumflexcomb commaturnedabovecomb dieresiscomb dotaccentcomb gravecomb hungarumlautcomb macroncomb ringcomb tildecomb];
 	@CombiningNonTopAccents = [cedillacomb ogonekcomb];

@@ -1,6 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="commaaccentcomb" format="2">
   <unicode hex="0326"/>
+  <anchor x="256" y="0" name="_bottom"/>
   <outline>
     <component base="comma" yOffset="-231"/>
   </outline>

@@ -3,6 +3,8 @@
   <advance width="512"/>
   <unicode hex="0069"/>
   <anchor x="252" y="0" name="bottom"/>
+  <anchor x="277" y="512" name="top"/>
+  <anchor x="272" y="0" name="ogonek"/>
   <outline>
     <contour>
       <point x="72" y="0" type="line"/>

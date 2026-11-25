@@ -3,5 +3,14 @@
   <advance width="512"/>
   <unicode hex="27E8"/>
   <outline>
+    <contour>
+      <point x="378" y="-122" type="line"/>
+      <point x="378" y="0" type="line"/>
+      <point x="186" y="302" type="line"/>
+      <point x="378" y="604" type="line"/>
+      <point x="378" y="726" type="line"/>
+      <point x="146" y="376" type="line"/>
+      <point x="146" y="228" type="line"/>
+    </contour>
   </outline>
 </glyph>

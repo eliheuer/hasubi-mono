@@ -1722,5 +1722,13 @@
     <string>zero.numr.glif</string>
     <key>zero.tf</key>
     <string>zero.tf.glif</string>
+    <key>uni0331</key>
+    <string>uni0331.glif</string>
+    <key>uni02BC</key>
+    <string>uni02BC.glif</string>
+    <key>uni05F3</key>
+    <string>uni05F3.glif</string>
+    <key>uni031B</key>
+    <string>uni031B.glif</string>
   </dict>
 </plist>

@@ -1,7 +1,16 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="rightanglebracket-math" format="2">
-  <advance width="600"/>
+  <advance width="512"/>
   <unicode hex="27E9"/>
   <outline>
+    <contour>
+      <point x="152" y="-122" type="line"/>
+      <point x="382" y="228" type="line"/>
+      <point x="382" y="376" type="line"/>
+      <point x="152" y="726" type="line"/>
+      <point x="152" y="604" type="line"/>
+      <point x="344" y="302" type="line"/>
+      <point x="152" y="0" type="line"/>
+    </contour>
   </outline>
 </glyph>

@@ -4,6 +4,7 @@
   <unicode hex="006F"/>
   <anchor x="256" y="0" name="bottom"/>
   <anchor x="256" y="544" name="top"/>
+  <anchor x="404" y="512" name="horn"/>
   <outline>
     <contour>
       <point x="256" y="-16" type="curve" smooth="yes"/>

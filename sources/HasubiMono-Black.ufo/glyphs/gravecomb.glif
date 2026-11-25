@@ -2,7 +2,7 @@
 <glyph name="gravecomb" format="2">
   <unicode hex="0300"/>
   <anchor x="256" y="512" name="_top"/>
-  <anchor x="212" y="670" name="top"/>
+  <anchor x="212" y="702" name="top"/>
   <outline>
     <contour>
       <point x="233" y="576" type="line"/>

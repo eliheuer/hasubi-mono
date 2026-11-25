@@ -955,6 +955,30 @@
 	</array>
 	<key>public.openTypeCategories</key>
 	<dict>
+		<key>K</key>
+		<string>base</string>
+		<key>d</key>
+		<string>base</string>
+		<key>e</key>
+		<string>base</string>
+		<key>k</key>
+		<string>base</string>
+		<key>t</key>
+		<string>base</string>
+		<key>x</key>
+		<string>base</string>
+		<key>X</key>
+		<string>base</string>
+		<key>jdotless</key>
+		<string>base</string>
+		<key>uni02BC</key>
+		<string>base</string>
+		<key>uni05F3</key>
+		<string>base</string>
+		<key>uni031B</key>
+		<string>mark</string>
+		<key>uni0331</key>
+		<string>mark</string>
 		<key>A</key>
 		<string>base</string>
 		<key>Aacute</key>

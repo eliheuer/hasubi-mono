@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="caroncomb.case" format="2">
   <anchor x="256" y="700" name="_top"/>
-  <anchor x="256" y="880" name="top"/>
+  <anchor x="256" y="912" name="top"/>
   <outline>
     <contour>
       <point x="216" y="768" type="line"/>
