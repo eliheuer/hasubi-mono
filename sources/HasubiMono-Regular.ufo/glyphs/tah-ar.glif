@@ -2,7 +2,8 @@
 <glyph name="tah-ar" format="2">
   <advance width="512"/>
   <unicode hex="0637"/>
-  <anchor x="360" y="336" name="top"/>
+  <anchor x="360" y="704" name="top"/>
+  <anchor x="256" y="0" name="bottom"/>
   <outline>
     <contour>
       <point x="40" y="0" type="line"/>

@@ -2,8 +2,8 @@
 <glyph name="khah-ar" format="2">
   <advance width="512"/>
   <unicode hex="062E"/>
-  <anchor x="328" y="0" name="bottom"/>
-  <anchor x="255" y="336" name="top"/>
+  <anchor x="328" y="-408" name="bottom"/>
+  <anchor x="255" y="1035" name="top"/>
   <outline>
     <component base="hah-ar"/>
     <component base="dotabove-ar" xOffset="243" yOffset="299"/>

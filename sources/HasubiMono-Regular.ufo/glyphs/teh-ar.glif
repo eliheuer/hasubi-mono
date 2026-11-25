@@ -3,7 +3,7 @@
   <advance width="512"/>
   <unicode hex="062A"/>
   <anchor x="256" y="0" name="bottom"/>
-  <anchor x="256" y="384" name="top"/>
+  <anchor x="256" y="592" name="top"/>
   <outline>
     <component base="behDotless-ar"/>
     <component base="twodotshorizontalabove-ar" yOffset="-128"/>

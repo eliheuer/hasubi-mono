@@ -2,7 +2,8 @@
 <glyph name="veh-ar" format="2">
   <advance width="512"/>
   <unicode hex="06A4"/>
-  <anchor x="352" y="416" name="top"/>
+  <anchor x="352" y="715" name="top"/>
+  <anchor x="270" y="0" name="bottom"/>
   <outline>
     <component base="fehDotless-ar"/>
     <component base="threedotsupabove-ar" xOffset="196" yOffset="158"/>

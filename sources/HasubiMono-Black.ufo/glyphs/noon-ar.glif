@@ -2,7 +2,8 @@
 <glyph name="noon-ar" format="2">
   <advance width="512"/>
   <unicode hex="0646"/>
-  <anchor x="256" y="208" name="top"/>
+  <anchor x="256" y="432" name="top"/>
+  <anchor x="256" y="-208" name="bottom"/>
   <outline>
     <component base="noonghunna-ar"/>
     <component base="dotabove-ar" yOffset="-304"/>

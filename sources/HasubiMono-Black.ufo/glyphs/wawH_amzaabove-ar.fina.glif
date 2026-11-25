@@ -1,7 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="wawHamzaabove-ar.fina" format="2">
   <advance width="512"/>
-  <anchor x="256" y="384" name="top"/>
+  <anchor x="256" y="568" name="top"/>
+  <anchor x="300" y="-208" name="bottom"/>
   <outline>
     <component base="waw-ar.fina"/>
     <component base="hamzaabove-ar" yOffset="-216"/>

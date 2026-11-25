@@ -2,7 +2,7 @@
 <glyph name="alefHamzaabove-ar.fina" format="2">
   <advance width="512"/>
   <anchor x="300" y="0" name="bottom"/>
-  <anchor x="240" y="768" name="top"/>
+  <anchor x="240" y="952" name="top"/>
   <outline>
     <component base="alef-ar.fina"/>
     <component base="hamzaabove-ar" xOffset="-16" yOffset="168"/>

@@ -2,8 +2,8 @@
 <glyph name="sheen-ar" format="2">
   <advance width="512"/>
   <unicode hex="0634"/>
-  <anchor x="313" y="0" name="bottom"/>
-  <anchor x="315" y="336" name="top"/>
+  <anchor x="313" y="-273" name="bottom"/>
+  <anchor x="315" y="688" name="top"/>
   <outline>
     <component base="seen-ar"/>
     <component base="threedotsupabove-ar" xOffset="59" yOffset="-176"/>

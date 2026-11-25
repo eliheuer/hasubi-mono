@@ -1,7 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="feh-ar.fina" format="2">
   <advance width="512"/>
-  <anchor x="352" y="416" name="top"/>
+  <anchor x="352" y="656" name="top"/>
+  <anchor x="256" y="0" name="bottom"/>
   <outline>
     <component base="fehDotless-ar.fina"/>
     <component base="dotabove-ar" xOffset="96" yOffset="-96"/>

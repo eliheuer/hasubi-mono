@@ -197,6 +197,7 @@ sub heh-ar by heh-ar.init;
 sub yeh-ar by yeh-ar.init;
 sub yehHamzaabove-ar by yehHamzaabove-ar.init;
 sub yehFarsi-ar by yehFarsi-ar.init;
+sub alefMaksura-ar by behDotless-ar.init;
 
 } init;
 
@@ -233,6 +234,7 @@ sub heh-ar by heh-ar.medi;
 sub yeh-ar by yeh-ar.medi;
 sub yehHamzaabove-ar by yehHamzaabove-ar.medi;
 sub yehFarsi-ar by yehFarsi-ar.medi;
+sub alefMaksura-ar by behDotless-ar.medi;
 
 } medi;
 

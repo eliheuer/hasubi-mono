@@ -2,6 +2,8 @@
 <glyph name="kaf-ar.init" format="2">
   <advance width="512"/>
   <unicode hex="FEDB"/>
+  <anchor x="248" y="512" name="top"/>
+  <anchor x="248" y="0" name="bottom"/>
   <outline>
     <contour>
       <point x="40" y="0" type="line"/>

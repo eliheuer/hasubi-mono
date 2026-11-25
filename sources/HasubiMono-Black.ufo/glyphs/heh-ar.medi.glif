@@ -1,6 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="heh-ar.medi" format="2">
   <advance width="512"/>
+  <anchor x="256" y="336" name="top"/>
+  <anchor x="256" y="-256" name="bottom"/>
   <outline>
     <contour>
       <point x="208" y="-256" type="curve" smooth="yes"/>

@@ -2,7 +2,7 @@
 <glyph name="seen-ar" format="2">
   <advance width="512"/>
   <unicode hex="0633"/>
-  <anchor x="313" y="0" name="bottom"/>
+  <anchor x="313" y="-273" name="bottom"/>
   <anchor x="315" y="336" name="top"/>
   <outline>
     <contour>

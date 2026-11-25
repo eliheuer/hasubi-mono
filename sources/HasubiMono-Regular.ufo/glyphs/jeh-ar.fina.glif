@@ -1,7 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="jeh-ar.fina" format="2">
   <advance width="512"/>
-  <anchor x="268" y="304" name="top"/>
+  <anchor x="268" y="656" name="top"/>
+  <anchor x="272" y="-256" name="bottom"/>
   <outline>
     <component base="reh-ar.fina"/>
     <component base="threedotsupabove-ar" xOffset="12" yOffset="-208"/>

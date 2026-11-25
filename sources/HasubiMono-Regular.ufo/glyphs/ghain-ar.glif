@@ -2,7 +2,8 @@
 <glyph name="ghain-ar" format="2">
   <advance width="512"/>
   <unicode hex="063A"/>
-  <anchor x="358" y="336" name="top"/>
+  <anchor x="358" y="576" name="top"/>
+  <anchor x="256" y="-320" name="bottom"/>
   <outline>
     <component base="ain-ar"/>
     <component base="dotabove-ar" xOffset="102" yOffset="-176"/>

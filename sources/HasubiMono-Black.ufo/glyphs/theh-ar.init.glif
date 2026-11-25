@@ -2,7 +2,7 @@
 <glyph name="theh-ar.init" format="2">
   <advance width="512"/>
   <anchor x="176" y="0" name="bottom"/>
-  <anchor x="333" y="232" name="top"/>
+  <anchor x="333" y="531" name="top"/>
   <outline>
     <component base="behDotless-ar.init"/>
     <component base="threedotsupabove-ar" xOffset="177" yOffset="-26"/>

@@ -1,7 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="qaf-ar.fina" format="2">
   <advance width="512"/>
-  <anchor x="352" y="272" name="top"/>
+  <anchor x="352" y="423" name="top"/>
+  <anchor x="270" y="-208" name="bottom"/>
   <outline>
     <component base="qafDotless-ar.fina"/>
     <component base="twodotshorizontalabove-ar" xOffset="196" yOffset="14"/>

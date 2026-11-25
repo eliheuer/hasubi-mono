@@ -1,7 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="tehMarbuta-ar.fina" format="2">
   <advance width="512"/>
-  <anchor x="234" y="336" name="top"/>
+  <anchor x="234" y="544" name="top"/>
+  <anchor x="280" y="0" name="bottom"/>
   <outline>
     <component base="heh-ar.fina"/>
     <component base="twodotshorizontalabove-ar" xOffset="-22" yOffset="-176"/>

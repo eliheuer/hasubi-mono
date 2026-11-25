@@ -2,6 +2,7 @@
 <glyph name="ain-ar.fina" format="2">
   <advance width="512"/>
   <anchor x="256" y="336" name="top"/>
+  <anchor x="240" y="-304" name="bottom"/>
   <outline>
     <contour>
       <point x="72" y="-168" type="curve" smooth="yes"/>

@@ -2,7 +2,8 @@
 <glyph name="jeh-ar" format="2">
   <advance width="512"/>
   <unicode hex="0698"/>
-  <anchor x="340" y="304" name="top"/>
+  <anchor x="340" y="656" name="top"/>
+  <anchor x="282" y="-256" name="bottom"/>
   <outline>
     <component base="reh-ar"/>
     <component base="threedotsupabove-ar" xOffset="84" yOffset="-208"/>

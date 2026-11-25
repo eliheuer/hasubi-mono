@@ -2,7 +2,7 @@
 <glyph name="alefMaksura-ar.fina" format="2">
   <advance width="512"/>
   <anchor x="256" y="-224" name="bottom"/>
-  <anchor x="76" y="0" name="top"/>
+  <anchor x="76" y="80" name="top"/>
   <outline>
     <contour>
       <point x="208" y="-224" type="curve" smooth="yes"/>

@@ -2,7 +2,8 @@
 <glyph name="dad-ar" format="2">
   <advance width="512"/>
   <unicode hex="0636"/>
-  <anchor x="295" y="334" name="top"/>
+  <anchor x="295" y="558" name="top"/>
+  <anchor x="204" y="-273" name="bottom"/>
   <outline>
     <component base="sad-ar"/>
     <component base="dotabove-ar" xOffset="39" yOffset="-178"/>

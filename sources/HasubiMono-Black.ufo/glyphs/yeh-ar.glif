@@ -2,8 +2,8 @@
 <glyph name="yeh-ar" format="2">
   <advance width="512"/>
   <unicode hex="064A"/>
-  <anchor x="276" y="-126" name="bottom"/>
-  <anchor x="69" y="0" name="top"/>
+  <anchor x="276" y="-350" name="bottom"/>
+  <anchor x="256" y="248" name="top"/>
   <outline>
     <component base="alefMaksura-ar"/>
     <component base="twodotshorizontalbelow-ar" xOffset="20" yOffset="-126"/>

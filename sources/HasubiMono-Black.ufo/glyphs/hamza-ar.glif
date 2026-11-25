@@ -2,6 +2,8 @@
 <glyph name="hamza-ar" format="2">
   <advance width="512"/>
   <unicode hex="0621"/>
+  <anchor x="256" y="424" name="top"/>
+  <anchor x="256" y="289" name="bottom"/>
   <outline>
     <contour>
       <point x="192" y="289" type="line"/>

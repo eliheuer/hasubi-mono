@@ -2,7 +2,8 @@
 <glyph name="feh-ar.init" format="2">
   <advance width="512"/>
   <unicode hex="FED3"/>
-  <anchor x="256" y="512" name="top"/>
+  <anchor x="256" y="736" name="top"/>
+  <anchor x="248" y="0" name="bottom"/>
   <outline>
     <component base="fehDotless-ar.init"/>
     <component base="dotabove-ar"/>

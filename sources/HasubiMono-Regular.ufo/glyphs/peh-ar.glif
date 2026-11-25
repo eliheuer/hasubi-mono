@@ -2,7 +2,7 @@
 <glyph name="peh-ar" format="2">
   <advance width="512"/>
   <unicode hex="067E"/>
-  <anchor x="256" y="0" name="bottom"/>
+  <anchor x="256" y="-338" name="bottom"/>
   <anchor x="256" y="384" name="top"/>
   <outline>
     <component base="behDotless-ar"/>

@@ -1,7 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="dad-ar.init" format="2">
   <advance width="512"/>
-  <anchor x="320" y="308" name="top"/>
+  <anchor x="320" y="532" name="top"/>
+  <anchor x="232" y="0" name="bottom"/>
   <outline>
     <component base="sad-ar.init"/>
     <component base="dotabove-ar" xOffset="64" yOffset="-204"/>

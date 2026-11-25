@@ -3,6 +3,8 @@
   <advance width="512"/>
   <anchor x="157" y="0" name="bottom_1"/>
   <anchor x="157" y="736" name="top_1"/>
+  <anchor x="251" y="920" name="top"/>
+  <anchor x="251" y="0" name="bottom"/>
   <outline>
     <component base="lam_alef-ar"/>
     <component base="hamzaabove-ar" xOffset="-99" yOffset="136"/>

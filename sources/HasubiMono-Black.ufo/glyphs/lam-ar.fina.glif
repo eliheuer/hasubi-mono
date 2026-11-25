@@ -1,6 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="lam-ar.fina" format="2">
   <advance width="512"/>
+  <anchor x="260" y="624" name="top"/>
+  <anchor x="260" y="-208" name="bottom"/>
   <outline>
     <contour>
       <point x="112" y="-208" type="curve" smooth="yes"/>

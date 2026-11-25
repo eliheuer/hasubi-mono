@@ -1,6 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="meem-ar.fina" format="2">
   <advance width="512"/>
+  <anchor x="240" y="256" name="top"/>
+  <anchor x="240" y="-256" name="bottom"/>
   <outline>
     <contour>
       <point x="288" y="-80" type="curve" smooth="yes"/>

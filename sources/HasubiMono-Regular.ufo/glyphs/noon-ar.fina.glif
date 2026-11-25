@@ -1,7 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="noon-ar.fina" format="2">
   <advance width="512"/>
-  <anchor x="256" y="304" name="top"/>
+  <anchor x="256" y="544" name="top"/>
+  <anchor x="280" y="-224" name="bottom"/>
   <outline>
     <component base="noonghunna-ar.fina"/>
     <component base="dotabove-ar" yOffset="-208"/>

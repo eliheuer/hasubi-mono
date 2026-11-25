@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="seen-ar.fina" format="2">
   <advance width="512"/>
-  <anchor x="313" y="0" name="bottom"/>
-  <anchor x="315" y="336" name="top"/>
+  <anchor x="313" y="-273" name="bottom"/>
+  <anchor x="315" y="384" name="top"/>
   <outline>
     <contour>
       <point x="76" y="376" type="line"/>

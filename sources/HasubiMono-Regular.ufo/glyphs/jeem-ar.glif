@@ -2,7 +2,7 @@
 <glyph name="jeem-ar" format="2">
   <advance width="512"/>
   <unicode hex="062C"/>
-  <anchor x="328" y="0" name="bottom"/>
+  <anchor x="328" y="-408" name="bottom"/>
   <anchor x="279" y="336" name="top"/>
   <outline>
     <component base="hah-ar"/>

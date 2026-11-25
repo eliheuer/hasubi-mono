@@ -2,7 +2,8 @@
 <glyph name="qaf-ar" format="2">
   <advance width="512"/>
   <unicode hex="0642"/>
-  <anchor x="352" y="272" name="top"/>
+  <anchor x="352" y="480" name="top"/>
+  <anchor x="260" y="-208" name="bottom"/>
   <outline>
     <component base="qafDotless-ar"/>
     <component base="twodotshorizontalabove-ar" xOffset="96" yOffset="-240"/>

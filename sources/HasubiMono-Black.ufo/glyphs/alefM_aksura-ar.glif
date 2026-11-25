@@ -2,8 +2,8 @@
 <glyph name="alefMaksura-ar" format="2">
   <advance width="512"/>
   <unicode hex="0649"/>
-  <anchor x="276" y="-126" name="bottom"/>
-  <anchor x="69" y="0" name="top"/>
+  <anchor x="276" y="-168" name="bottom"/>
+  <anchor x="256" y="248" name="top"/>
   <outline>
     <contour>
       <point x="112" y="-168" type="curve" smooth="yes"/>

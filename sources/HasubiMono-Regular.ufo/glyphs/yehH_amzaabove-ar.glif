@@ -3,7 +3,7 @@
   <advance width="512"/>
   <unicode hex="0626"/>
   <anchor x="258" y="-224" name="bottom"/>
-  <anchor x="69" y="-31" name="top"/>
+  <anchor x="69" y="312" name="top"/>
   <outline>
     <component base="alefMaksura-ar"/>
     <component base="hamzaabove-ar" xOffset="-187" yOffset="-735"/>

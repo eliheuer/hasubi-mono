@@ -1,7 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="ghain-ar.fina" format="2">
   <advance width="512"/>
-  <anchor x="256" y="336" name="top"/>
+  <anchor x="256" y="576" name="top"/>
+  <anchor x="240" y="-304" name="bottom"/>
   <outline>
     <component base="ain-ar.fina"/>
     <component base="dotabove-ar" yOffset="-176"/>

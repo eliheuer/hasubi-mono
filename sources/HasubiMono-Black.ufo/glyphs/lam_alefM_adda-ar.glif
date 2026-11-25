@@ -4,6 +4,7 @@
   <anchor x="157" y="0" name="bottom_1"/>
   <anchor x="157" y="736" name="top_1"/>
   <anchor x="166" y="944" name="top"/>
+  <anchor x="230" y="0" name="bottom"/>
   <outline>
     <component base="lam_alef-ar"/>
     <component base="madda-ar" xOffset="-115" yOffset="224"/>

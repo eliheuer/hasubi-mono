@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="yeh-ar.fina" format="2">
   <advance width="512"/>
-  <anchor x="256" y="-224" name="bottom"/>
-  <anchor x="76" y="0" name="top"/>
+  <anchor x="256" y="-464" name="bottom"/>
+  <anchor x="76" y="80" name="top"/>
   <outline>
     <component base="alefMaksura-ar.fina"/>
     <component base="twodotshorizontalbelow-ar" yOffset="-224"/>

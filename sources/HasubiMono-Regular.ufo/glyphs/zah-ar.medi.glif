@@ -1,7 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="zah-ar.medi" format="2">
   <advance width="512"/>
-  <anchor x="304" y="308" name="top"/>
+  <anchor x="304" y="736" name="top"/>
+  <anchor x="256" y="0" name="bottom"/>
   <outline>
     <component base="tah-ar.medi"/>
     <component base="dotabove-ar" xOffset="48" yOffset="-204"/>

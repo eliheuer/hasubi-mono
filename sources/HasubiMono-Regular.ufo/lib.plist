@@ -952,6 +952,7 @@
 		<string>cedilla</string>
 		<string>ogonek</string>
 		<string>ar.test.001</string>
+		<string>uni200C</string>
 	</array>
 	<key>public.openTypeCategories</key>
 	<dict>
@@ -979,6 +980,48 @@
 		<string>mark</string>
 		<key>uni0331</key>
 		<string>mark</string>
+		<key>gaf-ar</key>
+		<string>base</string>
+		<key>gaf-ar.fina</key>
+		<string>base</string>
+		<key>gaf-ar.init</key>
+		<string>base</string>
+		<key>gaf-ar.medi</key>
+		<string>base</string>
+		<key>hamza-ar</key>
+		<string>base</string>
+		<key>heh-ar.medi</key>
+		<string>base</string>
+		<key>kaf-ar</key>
+		<string>base</string>
+		<key>kaf-ar.fina</key>
+		<string>base</string>
+		<key>kaf-ar.init</key>
+		<string>base</string>
+		<key>kaf-ar.medi</key>
+		<string>base</string>
+		<key>keheh-ar</key>
+		<string>base</string>
+		<key>keheh-ar.fina</key>
+		<string>base</string>
+		<key>keheh-ar.init</key>
+		<string>base</string>
+		<key>keheh-ar.medi</key>
+		<string>base</string>
+		<key>lam-ar</key>
+		<string>base</string>
+		<key>lam-ar.fina</key>
+		<string>base</string>
+		<key>lam-ar.init</key>
+		<string>base</string>
+		<key>meem-ar</key>
+		<string>base</string>
+		<key>meem-ar.fina</key>
+		<string>base</string>
+		<key>meem-ar.init</key>
+		<string>base</string>
+		<key>meem-ar.medi</key>
+		<string>base</string>
 		<key>A</key>
 		<string>base</string>
 		<key>Aacute</key>
