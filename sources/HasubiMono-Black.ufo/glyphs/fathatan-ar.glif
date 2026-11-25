@@ -1,12 +1,36 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="fathatan-ar" format="2">
   <unicode hex="064B"/>
+  <anchor x="256" y="0" name="_top"/>
+  <anchor x="256" y="246" name="top"/>
   <outline>
+    <contour>
+      <point x="148" y="52" type="line"/>
+      <point x="152" y="46" type="line"/>
+      <point x="158" y="44" type="line"/>
+      <point x="368" y="108" type="line"/>
+      <point x="368" y="116" type="line"/>
+      <point x="364" y="154" type="line"/>
+      <point x="358" y="158" type="line"/>
+      <point x="148" y="92" type="line"/>
+    </contour>
+    <contour>
+      <point x="148" y="120" type="line"/>
+      <point x="152" y="114" type="line"/>
+      <point x="158" y="112" type="line"/>
+      <point x="368" y="176" type="line"/>
+      <point x="368" y="184" type="line"/>
+      <point x="364" y="222" type="line"/>
+      <point x="358" y="226" type="line"/>
+      <point x="148" y="160" type="line"/>
+    </contour>
   </outline>
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.originalWidth</key>
       <integer>600</integer>
+      <key>public.markColor</key>
+      <string>0.54,0.44,0.88,1</string>
     </dict>
   </lib>
 </glyph>

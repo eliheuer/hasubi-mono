@@ -3,11 +3,30 @@
   <advance width="512"/>
   <unicode hex="066D"/>
   <outline>
+    <contour>
+      <point x="280" y="506" type="line"/>
+      <point x="232" y="506" type="line"/>
+      <point x="224" y="388" type="line"/>
+      <point x="112" y="420" type="line"/>
+      <point x="96" y="372" type="line"/>
+      <point x="206" y="330" type="line"/>
+      <point x="140" y="232" type="line"/>
+      <point x="182" y="202" type="line"/>
+      <point x="256" y="292" type="line"/>
+      <point x="330" y="202" type="line"/>
+      <point x="372" y="232" type="line"/>
+      <point x="306" y="330" type="line"/>
+      <point x="416" y="372" type="line"/>
+      <point x="400" y="420" type="line"/>
+      <point x="288" y="388" type="line"/>
+    </contour>
   </outline>
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.glyph.widthMetricsKey</key>
       <string>space</string>
+      <key>public.markColor</key>
+      <string>0.54,0.44,0.88,1</string>
     </dict>
   </lib>
 </glyph>

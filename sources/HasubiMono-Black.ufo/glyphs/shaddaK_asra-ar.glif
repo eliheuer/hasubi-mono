@@ -1,11 +1,64 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="shaddaKasra-ar" format="2">
+  <anchor x="256" y="0" name="_top"/>
+  <anchor x="256" y="331" name="top"/>
   <outline>
+    <contour>
+      <point x="146" y="44" type="line"/>
+      <point x="148" y="36" type="line"/>
+      <point x="156" y="34" type="line"/>
+      <point x="364" y="100" type="line"/>
+      <point x="366" y="106" type="line"/>
+      <point x="362" y="144" type="line"/>
+      <point x="356" y="148" type="line"/>
+      <point x="146" y="84" type="line"/>
+    </contour>
+    <contour>
+      <point x="142" y="248" type="line"/>
+      <point x="180" y="256" type="line"/>
+      <point x="180" y="224" type="line"/>
+      <point x="186" y="214"/>
+      <point x="194" y="212"/>
+      <point x="202" y="214" type="curve"/>
+      <point x="228" y="220" type="line"/>
+      <point x="236" y="224"/>
+      <point x="240" y="228"/>
+      <point x="238" y="236" type="curve"/>
+      <point x="226" y="272" type="line"/>
+      <point x="264" y="282" type="line"/>
+      <point x="270" y="244" type="line"/>
+      <point x="274" y="234"/>
+      <point x="282" y="232"/>
+      <point x="292" y="234" type="curve" smooth="yes"/>
+      <point x="316" y="240" type="line" smooth="yes"/>
+      <point x="326" y="244"/>
+      <point x="328" y="252"/>
+      <point x="326" y="260" type="curve" smooth="yes"/>
+      <point x="314" y="304" type="line"/>
+      <point x="354" y="312" type="line"/>
+      <point x="362" y="264" type="line"/>
+      <point x="370" y="238"/>
+      <point x="364" y="220"/>
+      <point x="340" y="208" type="curve"/>
+      <point x="286" y="192" type="line"/>
+      <point x="272" y="188"/>
+      <point x="262" y="190"/>
+      <point x="256" y="200" type="curve"/>
+      <point x="250" y="194"/>
+      <point x="240" y="188"/>
+      <point x="230" y="184" type="curve"/>
+      <point x="196" y="174" type="line" smooth="yes"/>
+      <point x="170" y="168"/>
+      <point x="154" y="178"/>
+      <point x="150" y="208" type="curve" smooth="yes"/>
+    </contour>
   </outline>
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.originalWidth</key>
       <integer>512</integer>
+      <key>public.markColor</key>
+      <string>0.54,0.44,0.88,1</string>
     </dict>
   </lib>
 </glyph>

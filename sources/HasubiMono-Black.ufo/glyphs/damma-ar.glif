@@ -1,12 +1,68 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="damma-ar" format="2">
   <unicode hex="064F"/>
+  <anchor x="256" y="0" name="_top"/>
+  <anchor x="256" y="220" name="top"/>
   <outline>
+    <contour>
+      <point x="244" y="44" type="curve" smooth="yes"/>
+      <point x="284" y="44" type="line" smooth="yes"/>
+      <point x="324" y="44"/>
+      <point x="336" y="52"/>
+      <point x="336" y="82" type="curve" smooth="yes"/>
+      <point x="336" y="160" type="line" smooth="yes"/>
+      <point x="336" y="184"/>
+      <point x="316" y="200"/>
+      <point x="284" y="200" type="curve" smooth="yes"/>
+      <point x="278" y="200" type="line" smooth="yes"/>
+      <point x="244" y="200"/>
+      <point x="226" y="184"/>
+      <point x="226" y="160" type="curve" smooth="yes"/>
+      <point x="226" y="136" type="line" smooth="yes"/>
+      <point x="226" y="116"/>
+      <point x="238" y="106"/>
+      <point x="268" y="106" type="curve" smooth="yes"/>
+      <point x="304" y="106" type="line"/>
+      <point x="308" y="104" type="line"/>
+      <point x="308" y="88" type="line" smooth="yes"/>
+      <point x="308" y="72"/>
+      <point x="300" y="68"/>
+      <point x="280" y="68" type="curve" smooth="yes"/>
+      <point x="244" y="68" type="line" smooth="yes"/>
+      <point x="216" y="68"/>
+      <point x="206" y="76"/>
+      <point x="206" y="96" type="curve" smooth="yes"/>
+      <point x="206" y="104" type="line"/>
+      <point x="202" y="106" type="line"/>
+      <point x="180" y="106" type="line"/>
+      <point x="176" y="104" type="line"/>
+      <point x="176" y="94" type="line" smooth="yes"/>
+      <point x="176" y="56"/>
+      <point x="192" y="44"/>
+    </contour>
+    <contour>
+      <point x="254" y="140" type="curve" smooth="yes"/>
+      <point x="254" y="160" type="line" smooth="yes"/>
+      <point x="254" y="172"/>
+      <point x="262" y="176"/>
+      <point x="278" y="176" type="curve" smooth="yes"/>
+      <point x="284" y="176" type="line" smooth="yes"/>
+      <point x="300" y="176"/>
+      <point x="308" y="172"/>
+      <point x="308" y="160" type="curve" smooth="yes"/>
+      <point x="308" y="132" type="line"/>
+      <point x="304" y="130" type="line"/>
+      <point x="268" y="130" type="line" smooth="yes"/>
+      <point x="258" y="130"/>
+      <point x="254" y="132"/>
+    </contour>
   </outline>
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.originalWidth</key>
       <integer>600</integer>
+      <key>public.markColor</key>
+      <string>0.54,0.44,0.88,1</string>
     </dict>
   </lib>
 </glyph>

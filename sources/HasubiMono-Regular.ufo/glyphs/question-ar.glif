@@ -3,11 +3,64 @@
   <advance width="512"/>
   <unicode hex="061F"/>
   <outline>
+    <contour>
+      <point x="256" y="-16" type="curve" smooth="yes"/>
+      <point x="292" y="-16"/>
+      <point x="320" y="12"/>
+      <point x="320" y="48" type="curve" smooth="yes"/>
+      <point x="320" y="84"/>
+      <point x="292" y="112"/>
+      <point x="256" y="112" type="curve" smooth="yes"/>
+      <point x="220" y="112"/>
+      <point x="192" y="84"/>
+      <point x="192" y="48" type="curve" smooth="yes"/>
+      <point x="192" y="12"/>
+      <point x="220" y="-16"/>
+    </contour>
+    <contour>
+      <point x="304" y="178" type="curve"/>
+      <point x="312" y="186" type="line"/>
+      <point x="312" y="394" type="line"/>
+      <point x="304" y="402" type="line"/>
+      <point x="232" y="402" type="line" smooth="yes"/>
+      <point x="172" y="402"/>
+      <point x="152" y="424"/>
+      <point x="152" y="468" type="curve" smooth="yes"/>
+      <point x="152" y="536" type="line" smooth="yes"/>
+      <point x="152" y="612"/>
+      <point x="196" y="640"/>
+      <point x="256" y="640" type="curve" smooth="yes"/>
+      <point x="316" y="640"/>
+      <point x="360" y="616"/>
+      <point x="360" y="552" type="curve" smooth="yes"/>
+      <point x="360" y="520" type="line"/>
+      <point x="368" y="512" type="line"/>
+      <point x="424" y="512" type="line"/>
+      <point x="432" y="520" type="line"/>
+      <point x="432" y="552" type="line" smooth="yes"/>
+      <point x="432" y="656"/>
+      <point x="374" y="720"/>
+      <point x="256" y="720" type="curve" smooth="yes"/>
+      <point x="148" y="720"/>
+      <point x="80" y="668"/>
+      <point x="80" y="548" type="curve" smooth="yes"/>
+      <point x="80" y="454" type="line" smooth="yes"/>
+      <point x="80" y="378"/>
+      <point x="128" y="336"/>
+      <point x="200" y="330" type="curve" smooth="yes"/>
+      <point x="238" y="328"/>
+      <point x="216" y="184"/>
+      <point x="224" y="182" type="curve" smooth="yes"/>
+      <point x="248" y="180"/>
+      <point x="276" y="178"/>
+    </contour>
   </outline>
   <lib>
     <dict>
       <key>com.schriftgestaltung.Glyphs.glyph.widthMetricsKey</key>
       <string>space</string>
+      <key>public.markColor</key>
+      <string>0.54,0.44,0.88,1</string>
     </dict>
   </lib>
 </glyph>
