@@ -27,12 +27,11 @@ Variables = "variable"
 "contour_count:no-contour" = { Regular=35, Medium=35, SemiBold=35, Bold=35, ExtraBold=35, Black=35, VF=35 }
 "fontgarden/visible_ink:no-ink" = { Regular=49, Medium=49, SemiBold=49, Bold=49, ExtraBold=49, Black=49, VF=147 }
 
-# Counts of unattached marks, close stacks, gapped Arabic joins, and different
-# precomposed versus shaped outlines. Some gaps are intentional in Hasubi.
+# Counts of unattached marks, close stacks and gapped Arabic joins.
+# Some gaps are intentional in Hasubi.
 "fontgarden/marks_attach:not-attached" = { Regular=31, Medium=30, SemiBold=30, Bold=30, ExtraBold=30, Black=30, VF=91 }
 "fontgarden/stacked_marks:marks-touch" = { ExtraBold=2, Black=13, VF=13 }
 "fontgarden/arabic_joins:join-gap" = { Regular=122, Medium=122, SemiBold=122, Bold=122, ExtraBold=122, Black=121, VF=365 }
-"fontgarden/precomposed_match:composite-differs" = { Regular=82, Medium=82, SemiBold=82, Bold=82, ExtraBold=82, Black=82, VF=82 }
 
 # The sources declare a monospaced design but contain a PANOSE mismatch.
 "opentype/monospace:mono-bad-panose" = { Regular=1, Medium=1, SemiBold=1, Bold=1, ExtraBold=1, Black=1, VF=1 }

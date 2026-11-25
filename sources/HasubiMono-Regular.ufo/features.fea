@@ -32,6 +32,7 @@ feature fina;
 
 feature ccmp {
 # automatic
+include(canonical-composition.fea);
 # Match the comma forms used in the encoded Latvian letters.
 lookup ccmp_LatvianMarks {
     sub [G K k L l N n R r] cedillacomb' by commaaccentcomb;

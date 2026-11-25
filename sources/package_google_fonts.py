@@ -59,7 +59,7 @@ def main():
         # The built VF is derived from the designspace and UFOs by make build.
         inputs = [
             "Makefile", "requirements.txt", "sources/config.yaml", "sources/*.ufo",
-            "requirements.in", "sources/Hasubi-Mono.designspace",
+            "requirements.in", "sources/Hasubi-Mono.designspace", "sources/*.fea",
             "sources/package_google_fonts.py", "OFL.txt", "documentation/article",
         ]
         dirty = subprocess.check_output(
