@@ -12,7 +12,10 @@ legacy = {
 }
 archive_dirs = ("sources/master_ufo/", "documentation/drawbot/")
 current = [p for p in files if p not in legacy and not p.startswith(archive_dirs)]
-checks.OPTIONAL = [*checks.OPTIONAL, "sources/qa-baseline.toml", "documentation/site.html"]
+checks.OPTIONAL = [
+    *checks.OPTIONAL, "sources/qa-baseline.toml", "sources/canonical-composition.fea",
+    "documentation/site.html",
+]
 issues = (checks.layout_problems(root, current) + checks.reference_problems(root, files)
           + checks.contents_problems(root, files))
 for issue in issues:
