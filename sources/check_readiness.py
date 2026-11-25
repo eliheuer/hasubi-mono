@@ -163,7 +163,11 @@ def write_summary(output, report):
         lines.append('- **Arabic** · Draw the blank punctuation, signs and combining marks. Check '
                      'beh with fatha, damma, kasra and shadda in real words. The following Arabic codepoints are blank across the samples: '
                      + ', '.join(arabic) + '.')
+    elif not missing_ink:
+        lines.append('- Every encoded visible character has ink at all sampled weights.')
     lines += ['', '## Shaping and terminal text', '']
+    if not widths:
+        lines.append('- Every encoded spacing character advances 512 units and every nonspacing mark advances zero at the sampled weights.')
     cases = {
         'googlefonts/glyphsets/shape_languages': 'Inspect the failing language rows and reproduce each string '
             'with HarfBuzz. Review modern Arabic joining and Latin combining-mark coverage.',
@@ -181,8 +185,8 @@ def write_summary(output, report):
         if check in checks:
             lines.append(f'- {advice} (`{check}`)')
     if widths:
-        lines.append('- Review width exceptions in repeated code columns and choose which should occupy a '
-                     f"full terminal cell: {', '.join(widths)}.")
+        lines.append('- Restore the required advance for each width exception and proof repeated code columns. '
+                     f"Affected characters include {', '.join(widths)}.")
     issues = len(report['incompatible']) + len(report['structural_errors'])
     lines += ['', '## Masters and grades', '',
               f'- Cross-master structure and foreground GLIF lint found {issues} structural errors '

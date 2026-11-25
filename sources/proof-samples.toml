@@ -23,9 +23,9 @@ scripts = ["Latin"]
 text = "ÁĂÂÄÀĀÅÃ"
 
 [sample.hebrew]
-label = "Hebrew (undrawn)"
+label = "Hebrew review"
 scripts = ["Hebrew"]
-text = "אבגדהוזחטיךכלםמןנסעףפץצקרשת"
+text = "אבגדהוזחטיךכלםמןנסעףפץצקרשת  מלך שלום ענן עוף עץ"
 
 [text.latin]
 label = "Print proof"
