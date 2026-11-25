@@ -18,6 +18,7 @@ FILES = {
     FONT: "HasubiMono[wght].ttf",
     "OFL.txt": "OFL.txt",
     "documentation/article/ARTICLE.en_us.html": "article/ARTICLE.en_us.html",
+    "documentation/article/terminal-specimen.png": "article/terminal-specimen.png",
 }
 
 
@@ -35,16 +36,20 @@ def main():
         subprocess.run([gftools, "add-font", str(package)], check=True)
         path = package / "METADATA.pb"
         metadata = ReadProto(FamilyProto(), path)
+        # Arabic is Hasubi's primary script and falls below add-font's
+        # percentage threshold. Hebrew has 27 drawn base and final letters.
+        subsets = set(metadata.subsets) | {"arabic"}
         with TTFont(package / FILES[FONT]) as font:
             metadata.designer = font["name"].getDebugName(9)
+            cmap = font.getBestCmap()
+            glyf = font["glyf"]
+            hebrew_letters = range(0x05D0, 0x05EB)
+            if all(cp in cmap and glyf[cmap[cp]].numberOfContours != 0 for cp in hebrew_letters):
+                subsets.add("hebrew")
         metadata.category[:] = ["MONOSPACE"]
         metadata.classifications[:] = ["MONOSPACE"]
         metadata.primary_script = "Arab"
-        metadata.date_added = ""
-        # The broad Arabic subset falls below add-font's automatic percentage
-        # threshold. It carries the inked letters in the family's Arabic name.
-        # Keep the inferred subsets visible for review in the full package QA.
-        metadata.subsets[:] = sorted(set(metadata.subsets) | {"arabic"})
+        metadata.subsets[:] = sorted(subsets)
         metadata.source.repository_url = UPSTREAM
         metadata.source.branch = "main"
         metadata.source.config_yaml = "sources/config.yaml"
@@ -54,7 +59,8 @@ def main():
         # The built VF is derived from the designspace and UFOs by make build.
         inputs = [
             "Makefile", "requirements.txt", "sources/config.yaml", "sources/*.ufo",
-            "sources/*.designspace", "OFL.txt", "documentation/article",
+            "requirements.in", "sources/Hasubi-Mono.designspace",
+            "sources/package_google_fonts.py", "OFL.txt", "documentation/article",
         ]
         dirty = subprocess.check_output(
             ["git", "status", "--porcelain", "--", *inputs], cwd=ROOT
@@ -66,7 +72,7 @@ def main():
         WriteMetadata(metadata, path, comments=None)
         text = path.read_text()
         path.write_text(
-            "# Local preview. Google Fonts assigns date_added at onboarding.\n"
+            "# Local preview. date_added is the packaging date pending Google Fonts onboarding.\n"
             "# MONOSPACE and Arab describe the intended category and primary script.\n"
             + text
         )

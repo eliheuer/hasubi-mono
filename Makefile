@@ -47,7 +47,7 @@ test-catalog-profile: package-google-fonts ## Run the Google Fonts profile alone
 	.venv/bin/fontspector -p googlefonts --error-code-on fail --loglevel warn --succinct \
 		--json output/qa/catalog/fontspector.json --ghmarkdown output/qa/catalog/fontspector.md \
 		output/google-fonts/ofl/hasubimono/*.ttf output/google-fonts/ofl/hasubimono/METADATA.pb \
-		output/google-fonts/ofl/hasubimono/OFL.txt output/google-fonts/ofl/hasubimono/article/ARTICLE.en_us.html
+		output/google-fonts/ofl/hasubimono/OFL.txt output/google-fonts/ofl/hasubimono/article/ARTICLE.en_us.html output/google-fonts/ofl/hasubimono/article/*.png
 
 check-readiness: $(BUILD) ## Check sources, interpolation, drawn coverage, spacing and shaping
 	$(PYTHON) sources/check_readiness.py
