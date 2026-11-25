@@ -22,23 +22,14 @@ Variables = "variable"
 "fontgarden/grid:off-grid@400" = { VF=278 }
 "fontgarden/grid:off-grid@900" = { VF=281 }
 
-# Some encoded characters are blank. The two checks use different repertoires.
-# The variable ink check samples three weights.
-"contour_count:no-contour" = { Regular=35, Medium=35, SemiBold=35, Bold=35, ExtraBold=35, Black=35, VF=35 }
-"fontgarden/visible_ink:no-ink" = { Regular=49, Medium=49, SemiBold=49, Bold=49, ExtraBold=49, Black=49, VF=147 }
+# Four Latin base/mark pairs align exactly at their nominal positions.
+# The pinned check reports them because toggling mark does not move the ink.
+"fontgarden/marks_attach:not-attached" = { Regular=4, Medium=4, SemiBold=4, Bold=4, ExtraBold=4, Black=4, VF=12 }
 
-# Counts of unattached marks, close stacks and gapped Arabic joins.
-# Some gaps are intentional in Hasubi.
-"fontgarden/marks_attach:not-attached" = { Regular=31, Medium=30, SemiBold=30, Bold=30, ExtraBold=30, Black=30, VF=91 }
-"fontgarden/stacked_marks:marks-touch" = { ExtraBold=2, Black=13, VF=13 }
-"fontgarden/arabic_joins:join-gap" = { Regular=122, Medium=122, SemiBold=122, Bold=122, ExtraBold=122, Black=121, VF=365 }
-
-# The sources declare a monospaced design but contain a PANOSE mismatch.
-"opentype/monospace:mono-bad-panose" = { Regular=1, Medium=1, SemiBold=1, Bold=1, ExtraBold=1, Black=1, VF=1 }
-
-# Pinned Google Fonts checks flag Dutch acute attachment, missing Vietnamese
-# horn, and the Arabic positional forms of alef maksura.
-"googlefonts/glyphsets/shape_languages:failed-language-shaping" = { Regular=1, Medium=1, SemiBold=1, Bold=1, ExtraBold=1, Black=1, VF=1 }
+# Preserve the historical metal-type gaps. U+0649 now uses the existing
+# dotless initial and medial bodies, adding two measurements per sampled
+# weight of the same outlines already measured for U+066E.
+"fontgarden/arabic_joins:join-gap" = { Regular=124, Medium=124, SemiBold=124, Bold=124, ExtraBold=124, Black=123, VF=371 }
 
 # Preserve the existing variable filename. The upstream build directory name
 # differs from the canonical google/fonts submission directory.
