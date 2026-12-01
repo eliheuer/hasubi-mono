@@ -11,3 +11,5 @@ The export used the pinned glyphsLib with Glyphs metadata and GDEF generation. G
 ## Publishing
 
 Open `output/index.html` to review the current proofs and marketing media. Run `make proofs NO_BUILD=1` for standard and Hasubi-specific editions. The original print PDF remains available with `make proof`. To rebuild only portrait 002, run `make media NO_BUILD=1 FORMAT=002 CANVAS=portrait`. Run `make site` to collect existing results or `make release-site` to render the full collection. CI checks the local bundle on main and publishes the complete site on a full-site dispatch or a published release. Each build provides downloadable font and QA artifacts. Set the version in both masters before tagging. A published GitHub release receives the tested font archive. Creating a release is a separate designer decision. The family is in development under the SIL Open Font License 1.1.
+
+List layouts and canvases with `make formats`. To create a family study alongside the shared 002, run `make copy-format FORMAT=002 AS=hasubi-002`. Omit `AS` to customize 002 in this family. Edit the copied script in `documentation/media/videos/`.

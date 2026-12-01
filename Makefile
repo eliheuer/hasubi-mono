@@ -92,8 +92,13 @@ sources/Hasubi-Mono-Editor.designspace: sources/Hasubi-Mono.designspace
 
 ##@ Proofs, specimen and media
 
-formats: ## List the names that FORMAT, CANVAS and PAGE take
+formats: ## List the media layouts and canvases
 	$(FGTOOLS) media --list
+
+copy-format: ## Copy a shared layout into this family, optionally under a new name
+	@test -n "$(strip $(FORMAT))" || { echo 'Usage: make copy-format FORMAT=002 [AS=family-002]' >&2; exit 2; }
+	# Make predefines AS for the assembler. Only forward a name supplied by the caller.
+	$(FGTOOLS) media --copy "$(FORMAT)" $(if $(and $(filter command,$(origin AS)),$(strip $(AS))),--as "$(AS)",)
 
 proof: $(BUILD) ## Build, then write the print proof to output/proof/proof.pdf, or its pages PAGE=...
 	$(PYTHON) sources/print_proof.py $(PAGE)
@@ -122,10 +127,6 @@ media-custom: $(BUILD) ## Render the family-owned layouts
 media media-generic media-custom:
 	$(FGTOOLS) media $(if $(filter media-%,$@),--layouts $(patsubst media-%,%,$@)) $(FORMAT) $(if $(CANVAS),--canvas $(CANVAS),) $(if $(LATTICE),--lattice,)
 	$(FGTOOLS) index
-
-copy-format: ## Copy a default format into documentation/media/ to change it: make copy-format FORMAT=words
-	@test -n "$(FORMAT)" || { echo 'Name the format: make copy-format FORMAT=words' >&2; exit 2; }
-	$(FGTOOLS) media --copy $(FORMAT)
 
 site: index ## Package existing proofs, media, and QA reports into output/site/
 	$(FGTOOLS) site
