@@ -2,6 +2,11 @@ name: Build and check fonts
 
 on:
   workflow_dispatch:
+    inputs:
+      publish:
+        description: Render and publish the full proof and media collection
+        type: boolean
+        default: false
   release:
     types: [published]
   pull_request:
@@ -30,13 +35,26 @@ jobs:
             .venv/.crates2.json
           key: designbot-build-${{ runner.os }}-${{ hashFiles('requirements.txt') }}
       - name: Install the fontconfig headers that DesignBot needs to compile
-        run: sudo apt-get update && sudo apt-get install -y libfontconfig1-dev pkg-config
+        run: sudo apt-get update && sudo apt-get install -y libfontconfig1-dev pkg-config ffmpeg
       - run: make setup
       - run: make build
       - run: make test NO_BUILD=1
         env:
           QA_OPTIONS: ${{ github.event_name == 'release' && '--require-online' || '' }}
-      - run: make proof NO_BUILD=1
+      - name: Check the shared index and one portrait animation
+        if: ${{ !(github.event_name == 'release' || (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.publish)) }}
+        run: |
+          make proof proofs NO_BUILD=1
+          make media NO_BUILD=1 FORMAT=002 CANVAS=portrait
+          make site
+          cd output/site
+          for asset in media/videos/002/hasubi-mono_002_portrait.mp4 proof/full-proof.pdf proof/standard/print-proof.pdf proof/proof.pdf; do
+            test -s "$asset"
+            grep -Fq "$asset" index.html
+          done
+      - name: Render and package the full collection
+        if: github.event_name == 'release' || (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.publish)
+        run: make release-site NO_BUILD=1
       - run: make package-google-fonts NO_BUILD=1
       - name: Inspect design readiness
         id: design
@@ -64,11 +82,8 @@ jobs:
             output/proof/
             output/readiness/
             output/google-fonts/
-      - name: Assemble proof and QA site
-        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
-        run: make collect-site
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
-        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        if: github.event_name == 'release' || (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.publish)
         with:
           path: output/site
       - name: Package release fonts
@@ -81,7 +96,7 @@ jobs:
           path: hasubi-mono-fonts.zip
 
   publish:
-    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    if: github.event_name == 'release' || (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.publish)
     needs: build
     runs-on: ubuntu-24.04
     permissions:

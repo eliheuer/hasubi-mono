@@ -12,3 +12,24 @@ tagline = "A horizontal-contrast monospace for text editors and terminals"
 words = ["Hasubi", "Mono", "Print", "Proof", "Python", "grid", "polygon"]
 arabic = ["حاسوبي", "مونو", "أشهد", "إلهي", "خلقتني"]
 glyphs = ["A", "ب", "ح", "g", "0", "{"]
+
+[review]
+standard_dir = "proof/standard"
+
+[[review.sections]]
+title = "Hasubi Mono Family Proofs"
+description = "Hasubi reading pages, Arabic marks and joining forms."
+[review.sections.links]
+"proof/proof.pdf" = "Original Print Proof"
+"proof/print-proof.pdf" = "Print Proof"
+"proof/print-proof-grid.pdf" = "Print Proof with Red Grid"
+"proof/full-proof.pdf" = "Full Proof"
+"proof/full-proof-grid.pdf" = "Full Proof with Red Grid"
+"proof/hebrew-cascadia-review.png" = "Hebrew Drawing Comparison"
+
+[[review.sections]]
+title = "Quality Reports"
+assets = ["qa/all"]
+[review.sections.links]
+"qa/all/fontspector.md" = "Family QA Report"
+"qa/all/fontspector.json" = "Family QA Results"

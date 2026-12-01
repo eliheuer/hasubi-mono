@@ -15,6 +15,11 @@ help: ## Print this list
 setup: ## Install the pinned Python and Rust tools of the project into .venv/
 	python3 -m venv .venv
 	$(PYTHON) -m pip install -r requirements.txt
+	@pin="$$(sed -n '/^fgtools @ /p' requirements.txt)"; \
+	if ! $(PYTHON) -m pip freeze | grep -Fxq "$$pin"; then \
+		$(PYTHON) -m pip install --no-deps --force-reinstall "$$pin" && \
+		$(PYTHON) -m pip freeze | grep -Fx "$$pin"; \
+	fi
 	$(FGTOOLS) install-tools
 
 venv: setup
@@ -92,27 +97,49 @@ formats: ## List the names that FORMAT, CANVAS and PAGE take
 
 proof: $(BUILD) ## Build, then write the print proof to output/proof/proof.pdf, or its pages PAGE=...
 	$(PYTHON) sources/print_proof.py $(PAGE)
+	$(FGTOOLS) index
 
-proofs: $(BUILD) ## Render compact print and full review PDFs with plain and red-grid versions
+index: ## Refresh the shared proof and media index
+	$(FGTOOLS) index
+
+proofs: standard-proofs family-proofs ## Render the standard and Hasubi proof editions
+
+standard-proofs: $(BUILD) ## Render the standard editions under output/proof/standard/
+	$(FGTOOLS) proofs $(PAGE)
+	$(FGTOOLS) index
+
+family-proofs: $(BUILD) ## Render the Hasubi editions with the Arabic marks and joining pages
 	$(PYTHON) sources/print_proof.py --suite $(PAGE)
+	$(FGTOOLS) index
 
 specimen: $(BUILD) ## Build, then write the print specimen to output/specimen/, or its pages PAGE=...
 	$(FGTOOLS) media --specimen $(PAGE)
+	$(FGTOOLS) index
 
-media: $(BUILD) ## Build, then render the images, carousels and videos into output/media/, or FORMAT=... CANVAS=...
-	$(FGTOOLS) media $(FORMAT) $(if $(CANVAS),--canvas $(CANVAS),) $(if $(LATTICE),--lattice,)
+media: $(BUILD) ## Render the marketing media, or select FORMAT and CANVAS
+media-generic: $(BUILD) ## Render the shared Font.Garden layouts
+media-custom: $(BUILD) ## Render the family-owned layouts
+media media-generic media-custom:
+	$(FGTOOLS) media $(if $(filter media-%,$@),--layouts $(patsubst media-%,%,$@)) $(FORMAT) $(if $(CANVAS),--canvas $(CANVAS),) $(if $(LATTICE),--lattice,)
+	$(FGTOOLS) index
 
 copy-format: ## Copy a default format into documentation/media/ to change it: make copy-format FORMAT=words
 	@test -n "$(FORMAT)" || { echo 'Name the format: make copy-format FORMAT=words' >&2; exit 2; }
 	$(FGTOOLS) media --copy $(FORMAT)
 
-site: proof test ## Build the print proof and full QA site for GitHub Pages
-	$(MAKE) collect-site
-
-collect-site: ## Collect the existing proof and QA reports into output/site/
+site: index ## Package existing proofs, media, and QA reports into output/site/
 	$(FGTOOLS) site
-	cp -R output/qa/all output/site/qa
-	cp documentation/site.html output/site/index.html
+	@if test -f output/proof/proof.pdf; then cp output/proof/proof.pdf output/site/proof.pdf; fi
+	@for ext in json md; do \
+		if test -f "output/qa/all/fontspector.$$ext"; then mkdir -p output/site/qa; cp "output/qa/all/fontspector.$$ext" "output/site/qa/fontspector.$$ext"; fi; \
+	done
+
+collect-site: site ## Package the existing site (compatibility alias)
+
+release-site: proof proofs specimen media ## Render and package all standard and Hasubi editions
+	$(MAKE) site
+
+.PHONY: index standard-proofs family-proofs media-generic media-custom release-site
 
 proof-web: $(BUILD) ## Build, then serve the font beside the fonts of reference-fonts/ in a browser
 	$(FGTOOLS) proof-web --current

@@ -14,7 +14,7 @@ cryptography==50.0.2
 defcon==0.12.2
 diffenator3==1.1.4
 ffmpeg-python==0.2.0
-fgtools @ git+https://github.com/fontgarden/fgtools@58a5375ac5d679c1cca40175daf7bf810417bf02
+fgtools @ git+https://github.com/fontgarden/fgtools@347f86d0d8b982be1ebe76cd84cd03dc232b837a
 filelock==4.2.10
 fontFeatures==1.9.0
 fontmake==3.12.2
